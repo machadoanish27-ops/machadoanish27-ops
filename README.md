@@ -184,15 +184,15 @@ class AnishMachado:
 
 ## 🎯 Interactive Challenges
 
-**🧩 Today's coding challenge: Reverse a Linked List**
+**🧩 Today's coding challenge: FizzBuzz**
 
-> Reverse a singly linked list and return the new head.
+> Print numbers from 1 to n, replacing multiples of 3 with Fizz, 5 with Buzz, and both with FizzBuzz.
 
 💡 *Come back tomorrow for a new challenge!*
 
 **🎲 Random Tech Fact Generator**
 
-**Did you know?** The first computer mouse was made of wood.
+**Did you know?** The term 'debugging' became popular in early computing because engineers literally removed faults from machines.
 
 ---
 
